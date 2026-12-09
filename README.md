@@ -14,8 +14,12 @@ Using the np.linalg.solve(), we can find the solutions.
 ### Step 4: 
 End the program
 ## Program:
+<img width="1283" height="792" alt="Screenshot 2026-12-06 163037" src="https://github.com/user-attachments/assets/eb679bda-35d5-4053-9dd8-0c7b0c414488" />
 
-## Output:
+## Output: 
+<img width="1243" height="165" alt="Screenshot 2026-12-06 163054" src="https://github.com/user-attachments/assets/ff3a0822-b613-4e95-82fa-01aa94b33c90" />
+
+
 ## Result: 
 Thus the solutions for the linear equations are successfully solved using python program
 
